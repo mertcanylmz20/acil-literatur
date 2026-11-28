@@ -2925,5 +2925,207 @@
         "sayi": 16
       }
     ]
+  },
+  {
+    "no": 17,
+    "tarih": "2026-11-28",
+    "kayitlar": [
+      {
+        "pmid": "43065113",
+        "baslik": "Predictive performance of bedside physiological parameters for the failure of prophylactic non-invasive ventilation after extubation.",
+        "dergi": "Crit Care",
+        "doi": "10.1186/s13054-026-06453-4",
+        "tipler": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Noninvasive Ventilation",
+          "Female",
+          "Male",
+          "Aged",
+          "Airway Extubation",
+          "Middle Aged",
+          "Predictive Value of Tests",
+          "Cross-Over Studies",
+          "Treatment Failure",
+          "Respiratory Insufficiency",
+          "ROC Curve",
+          "Tidal Volume"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "11",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "B dergisi +3",
+          "öncelikli konu +4"
+        ],
+        "puan": 17,
+        "konular": [
+          "Solunum"
+        ],
+        "eklendi": "2026-11-28",
+        "sayi": 17
+      },
+      {
+        "pmid": "43051187",
+        "baslik": "Early middle meningeal artery embolisation plus standard treatment versus standard treatment alone for chronic subdural haematoma in France (OTEMACS): a randomised, open-label, controlled trial.",
+        "dergi": "Lancet Neurol",
+        "doi": "10.1016/S1474-4422(26)00360-1",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Female",
+          "Embolization, Therapeutic",
+          "Hematoma, Subdural, Chronic",
+          "Male",
+          "Meningeal Arteries",
+          "France",
+          "Aged",
+          "Middle Aged",
+          "Treatment Outcome",
+          "Aged, 80 and over",
+          "Combined Modality Therapy"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-20",
+        "sayi": 17
+      },
+      {
+        "pmid": "43051186",
+        "baslik": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
+        "dergi": "Lancet Neurol",
+        "doi": "10.1016/S1474-4422(26)00336-4",
+        "tipler": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Clinical Trial, Phase III"
+        ],
+        "mesh": [
+          "Adult",
+          "Aged",
+          "Aged, 80 and over",
+          "Female",
+          "Humans",
+          "Male",
+          "Middle Aged",
+          "Young Adult",
+          "Administration, Oral",
+          "Amyotrophic Lateral Sclerosis",
+          "Double-Blind Method",
+          "Edaravone",
+          "Free Radical Scavengers",
+          "Treatment Outcome"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-20",
+        "sayi": 17
+      },
+      {
+        "pmid": "43050189",
+        "baslik": "Multicomponent Lifestyle Intervention and Brain Aging: A Secondary Analysis of a Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.44426",
+        "tipler": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Aged",
+          "Aged, 80 and over",
+          "Female",
+          "Humans",
+          "Male",
+          "Aging",
+          "Brain",
+          "Cognitive Dysfunction",
+          "Cognitive Enhancement",
+          "Cognitive Training",
+          "Exercise",
+          "Life Style",
+          "Magnetic Resonance Imaging",
+          "Single-Blind Method"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-20",
+        "sayi": 17
+      },
+      {
+        "pmid": "43038430",
+        "baslik": "Biatrial Versus Left Atrial Maze Ablation During Cardiac Valve Surgery for Persistent Atrial Fibrillation: The ABLATION Trial.",
+        "dergi": "Circulation",
+        "doi": "10.1161/CIRCULATIONAHA.126.083005",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Comparative Study"
+        ],
+        "mesh": [
+          "Atrial Fibrillation",
+          "Humans",
+          "Female",
+          "Male",
+          "Middle Aged",
+          "Maze Procedure",
+          "Catheter Ablation",
+          "Single-Blind Method",
+          "Aged",
+          "Treatment Outcome",
+          "Heart Atria",
+          "Cardiac Surgical Procedures",
+          "Mitral Valve"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "17",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-20",
+        "sayi": 17
+      }
+    ]
   }
 ]
