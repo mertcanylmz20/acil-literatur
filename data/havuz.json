@@ -5724,7 +5724,7 @@
     "puan": 16,
     "konular": [],
     "eklendi": "2026-11-20",
-    "sayi": null
+    "sayi": 18
   },
   "43037986": {
     "pmid": "43037986",
@@ -5760,7 +5760,7 @@
     "puan": 16,
     "konular": [],
     "eklendi": "2026-11-20",
-    "sayi": null
+    "sayi": 18
   },
   "43037983": {
     "pmid": "43037983",
@@ -6060,7 +6060,7 @@
     "puan": 16,
     "konular": [],
     "eklendi": "2026-11-28",
-    "sayi": null
+    "sayi": 18
   },
   "43084296": {
     "pmid": "43084296",
@@ -6344,7 +6344,7 @@
     "puan": 16,
     "konular": [],
     "eklendi": "2026-11-28",
-    "sayi": null
+    "sayi": 18
   },
   "43071375": {
     "pmid": "43071375",
@@ -6423,5 +6423,297 @@
     ],
     "eklendi": "2026-11-28",
     "sayi": 17
+  },
+  "43126528": {
+    "pmid": "43126528",
+    "baslik": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+    "dergi": "BMJ",
+    "doi": "10.1136/bmj-2026-091648",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Atrial Fibrillation",
+      "Female",
+      "Quality of Life",
+      "Middle Aged",
+      "Male",
+      "Aged",
+      "Exercise Therapy",
+      "Norway",
+      "Aged, 80 and over",
+      "Adult",
+      "Treatment Outcome",
+      "Exercise",
+      "Young Adult"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "02",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "Multicenter Study +2",
+      "A dergisi +6"
+    ],
+    "puan": 16,
+    "konular": [],
+    "eklendi": "2026-12-04",
+    "sayi": null
+  },
+  "43120611": {
+    "pmid": "43120611",
+    "baslik": "Artificial intelligence-assisted point-of-care ultrasound training in novice learners: a systematic review and quality appraisal of controlled trials.",
+    "dergi": "Crit Care",
+    "doi": "10.1186/s13054-026-06296-z",
+    "tipler": [
+      "Systematic Review",
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Ultrasonography",
+      "Point-of-Care Systems",
+      "Artificial Intelligence",
+      "Clinical Competence"
+    ],
+    "yil": "2026",
+    "ay": "Sep",
+    "gun": "11",
+    "gerekce": [
+      "Systematic Review +6",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 13,
+    "konular": [
+      "Tanısal"
+    ],
+    "eklendi": "2026-12-04",
+    "sayi": null
+  },
+  "43117736": {
+    "pmid": "43117736",
+    "baslik": "Speech Heterogeneity and Functional Connectivity in Individuals at Clinical High Risk of Psychosis.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.45529",
+    "tipler": [
+      "Journal Article",
+      "Multicenter Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Male",
+      "Psychotic Disorders",
+      "Adult",
+      "Adolescent",
+      "Magnetic Resonance Imaging",
+      "Young Adult",
+      "Cohort Studies",
+      "Child",
+      "Speech",
+      "Brain",
+      "Risk Assessment"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Multicenter Study +2",
+      "A dergisi +6"
+    ],
+    "puan": 8,
+    "konular": [],
+    "eklendi": "2026-12-04",
+    "sayi": null
+  },
+  "43117733": {
+    "pmid": "43117733",
+    "baslik": "Educational Video and Telecare for Acute Musculoskeletal Pain in Older Adults: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.46620",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Aged",
+      "Musculoskeletal Pain",
+      "Male",
+      "Middle Aged",
+      "Patient Education as Topic",
+      "Telemedicine",
+      "North Carolina",
+      "Acute Pain",
+      "Pain Measurement",
+      "Aged, 80 and over",
+      "Pain Management",
+      "Emergency Service, Hospital"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2026-12-04",
+    "sayi": null
+  },
+  "43117729": {
+    "pmid": "43117729",
+    "baslik": "Sex Differences in Hospitalized Patients With Hyponatremia.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.47712",
+    "tipler": [
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Hyponatremia",
+      "Female",
+      "Male",
+      "Hospitalization",
+      "Aged",
+      "Prospective Studies",
+      "Sex Factors",
+      "Sodium",
+      "Aged, 80 and over",
+      "Middle Aged"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "Multicenter Study +2",
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 20,
+    "konular": [
+      "Metabolik"
+    ],
+    "eklendi": "2026-12-04",
+    "sayi": 18
+  },
+  "43111830": {
+    "pmid": "43111830",
+    "baslik": "World Health Organization Emergency Care Toolkit Implementation in Ethiopian Hospitals: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.44110",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Ethiopia",
+      "World Health Organization",
+      "Female",
+      "Male",
+      "Adult",
+      "Emergency Medical Services",
+      "Emergency Service, Hospital",
+      "Cross-Over Studies",
+      "Resource-Limited Settings",
+      "Middle Aged",
+      "Child",
+      "Infant"
+    ],
+    "yil": "2026",
+    "ay": "Nov",
+    "gun": "02",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2026-12-04",
+    "sayi": null
+  },
+  "43111829": {
+    "pmid": "43111829",
+    "baslik": "Health Action Process Approach-Based Physical Activity for Gestational Diabetes: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.46166",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Diabetes, Gestational",
+      "Pregnancy",
+      "Adult",
+      "Exercise",
+      "China",
+      "Pregnancy Outcome"
+    ],
+    "yil": "2026",
+    "ay": "Nov",
+    "gun": "02",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2026-12-04",
+    "sayi": null
+  },
+  "43111570": {
+    "pmid": "43111570",
+    "baslik": "Implementation of a guideline-informed chest wall trauma pathway was associated with lower critical care burden, concentrated in chest-wall related ventilation: a two-era cohort study.",
+    "dergi": "Eur J Trauma Emerg Surg",
+    "doi": "10.1007/s00068-026-03403-1",
+    "tipler": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "mesh": [
+      "Adult",
+      "Aged",
+      "Female",
+      "Humans",
+      "Male",
+      "Middle Aged",
+      "Critical Care",
+      "Critical Pathways",
+      "Intensive Care Units",
+      "Length of Stay",
+      "Practice Guidelines as Topic",
+      "Respiration, Artificial",
+      "Retrospective Studies",
+      "Rib Fractures",
+      "Thoracic Injuries",
+      "Thoracic Wall"
+    ],
+    "yil": "2026",
+    "ay": "Nov",
+    "gun": "30",
+    "gerekce": [
+      "Observational Study +1",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 8,
+    "konular": [
+      "Solunum"
+    ],
+    "eklendi": "2026-12-04",
+    "sayi": null
   }
 }

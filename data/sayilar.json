@@ -3127,5 +3127,195 @@
         "sayi": 17
       }
     ]
+  },
+  {
+    "no": 18,
+    "tarih": "2026-12-04",
+    "kayitlar": [
+      {
+        "pmid": "43117729",
+        "baslik": "Sex Differences in Hospitalized Patients With Hyponatremia.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.47712",
+        "tipler": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Hyponatremia",
+          "Female",
+          "Male",
+          "Hospitalization",
+          "Aged",
+          "Prospective Studies",
+          "Sex Factors",
+          "Sodium",
+          "Aged, 80 and over",
+          "Middle Aged"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6",
+          "öncelikli konu +4"
+        ],
+        "puan": 20,
+        "konular": [
+          "Metabolik"
+        ],
+        "eklendi": "2026-12-04",
+        "sayi": 18
+      },
+      {
+        "pmid": "43037987",
+        "baslik": "Multilevel Mobility Intervention and Life-Space Mobility in Older Hospitalized Medical Patients: A Cluster Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.43903",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Equivalence Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Hospitalization",
+          "Male",
+          "Female",
+          "Aged",
+          "Switzerland",
+          "Mobility Limitation",
+          "Aged, 80 and over",
+          "Activities of Daily Living"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-20",
+        "sayi": 18
+      },
+      {
+        "pmid": "43037986",
+        "baslik": "Study Rationale, Enrollment Characteristics, and Central Review of Clinical Stage: The INTACT Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.44122",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Clinical Trial, Phase III",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Urinary Bladder Neoplasms",
+          "Female",
+          "Neoplasm Staging",
+          "Male",
+          "Aged",
+          "Antibodies, Monoclonal, Humanized",
+          "Middle Aged",
+          "Chemoradiotherapy",
+          "Patient Selection"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-20",
+        "sayi": 18
+      },
+      {
+        "pmid": "43084300",
+        "baslik": "Simplified Regimen for Hypertension Management With Telemedicine and Blood Pressure Self-Monitoring: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.45941",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Middle Aged",
+          "Blood Pressure Monitoring, Ambulatory",
+          "Telemedicine",
+          "Male",
+          "Female",
+          "Adult",
+          "Hypertension",
+          "Antihypertensive Agents",
+          "Aged",
+          "Blood Pressure",
+          "China",
+          "Remote Patient Monitoring"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-28",
+        "sayi": 18
+      },
+      {
+        "pmid": "43071379",
+        "baslik": "ABBV-CLS-7262 in Amyotrophic Lateral Sclerosis: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.45545",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Amyotrophic Lateral Sclerosis",
+          "Male",
+          "Female",
+          "Double-Blind Method",
+          "Middle Aged",
+          "Aged",
+          "Disease Progression",
+          "Treatment Outcome",
+          "Integrated Stress Response",
+          "Eukaryotic Initiation Factor-2"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-11-28",
+        "sayi": 18
+      }
+    ]
   }
 ]
