@@ -3317,5 +3317,206 @@
         "sayi": 18
       }
     ]
+  },
+  {
+    "no": 19,
+    "tarih": "2026-12-12",
+    "kayitlar": [
+      {
+        "pmid": "43126528",
+        "baslik": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+        "dergi": "BMJ",
+        "doi": "10.1136/bmj-2026-091648",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Atrial Fibrillation",
+          "Female",
+          "Quality of Life",
+          "Middle Aged",
+          "Male",
+          "Aged",
+          "Exercise Therapy",
+          "Norway",
+          "Aged, 80 and over",
+          "Adult",
+          "Treatment Outcome",
+          "Exercise",
+          "Young Adult"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-12-04",
+        "sayi": 19
+      },
+      {
+        "pmid": "43153225",
+        "baslik": "Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.47517",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Female",
+          "Breast Neoplasms",
+          "Body Composition",
+          "Middle Aged",
+          "Cancer Survivors",
+          "Life Style",
+          "Spain",
+          "Body Mass Index",
+          "Weight Loss",
+          "Exercise",
+          "Adult",
+          "Aged"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-12-12",
+        "sayi": 19
+      },
+      {
+        "pmid": "43153221",
+        "baslik": "Intermittently Scanned Continuous Glucose Monitoring in Gestational Diabetes: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.48022",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Female",
+          "Diabetes, Gestational",
+          "Pregnancy",
+          "Continuous Glucose Monitoring",
+          "Adult",
+          "Blood Glucose",
+          "Blood Glucose Self-Monitoring",
+          "Patient Satisfaction",
+          "Republic of Korea",
+          "Postpartum Period"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-12-12",
+        "sayi": 19
+      },
+      {
+        "pmid": "43084787",
+        "baslik": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.",
+        "dergi": "N Engl J Med",
+        "doi": "10.1056/NEJMoa2607848",
+        "tipler": [
+          "Journal Article",
+          "Meta-Analysis"
+        ],
+        "mesh": [
+          "Humans",
+          "Antihypertensive Agents",
+          "Blood Pressure",
+          "Cardiovascular Diseases",
+          "Heart Disease Risk Factors",
+          "Hypertension",
+          "Randomized Controlled Trials as Topic",
+          "Stroke",
+          "Myocardial Ischemia",
+          "Heart Failure",
+          "Hospitalization",
+          "Incidence",
+          "Bradycardia",
+          "Hypotension",
+          "Accidental Falls",
+          "Treatment Outcome"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "26",
+        "gerekce": [
+          "Meta-Analysis +6",
+          "A dergisi +6",
+          "öncelikli konu +4"
+        ],
+        "puan": 16,
+        "konular": [
+          "Kardiyoloji",
+          "Nöroloji"
+        ],
+        "eklendi": "2026-11-28",
+        "sayi": 19
+      },
+      {
+        "pmid": "42989388",
+        "baslik": "Bougie guided versus Endotracheal tube with Stylet guided intubation in critically injured patients with Difficult airway characteristics (BEST trial): randomised clinical trial.",
+        "dergi": "Scand J Trauma Resusc Emerg Med",
+        "doi": "10.1186/s13049-026-01670-w",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Comparative Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Intubation, Intratracheal",
+          "Female",
+          "Male",
+          "Prospective Studies",
+          "Adult",
+          "Middle Aged",
+          "Laryngoscopy",
+          "Airway Management",
+          "Wounds and Injuries",
+          "Critical Illness"
+        ],
+        "yil": "2026",
+        "ay": "Aug",
+        "gun": "10",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "B dergisi +3",
+          "öncelikli konu +4"
+        ],
+        "puan": 15,
+        "konular": [
+          "Travma",
+          "Havayolu"
+        ],
+        "eklendi": "2026-11-06",
+        "sayi": 19
+      }
+    ]
   }
 ]
