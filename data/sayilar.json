@@ -3518,5 +3518,190 @@
         "sayi": 19
       }
     ]
+  },
+  {
+    "no": 20,
+    "tarih": "2026-12-18",
+    "kayitlar": [
+      {
+        "pmid": "43191139",
+        "baslik": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+        "dergi": "J Am Coll Cardiol",
+        "doi": "10.1016/j.jacc.2026.10.060",
+        "tipler": [
+          "Journal Article",
+          "Practice Guideline",
+          "Review"
+        ],
+        "mesh": [
+          "Humans",
+          "Cardiomyopathy, Hypertrophic",
+          "American Heart Association",
+          "United States",
+          "Cardiology"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "14",
+        "gerekce": [
+          "Practice Guideline +10",
+          "B dergisi +3"
+        ],
+        "puan": 13,
+        "konular": [],
+        "eklendi": "2026-12-18",
+        "sayi": 20
+      },
+      {
+        "pmid": "43191520",
+        "baslik": "Milrinone and Oxygenation in Congenital Diaphragmatic Hernia: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.49055",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Milrinone",
+          "Hernias, Diaphragmatic, Congenital",
+          "Infant, Newborn",
+          "Female",
+          "Male",
+          "Pilot Projects",
+          "Vasodilator Agents",
+          "Extracorporeal Membrane Oxygenation",
+          "Hypoxia",
+          "Respiratory Insufficiency",
+          "Treatment Outcome"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6",
+          "öncelikli konu +4"
+        ],
+        "puan": 20,
+        "konular": [
+          "Solunum"
+        ],
+        "eklendi": "2026-12-18",
+        "sayi": 20
+      },
+      {
+        "pmid": "43197445",
+        "baslik": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.48847",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Male",
+          "Female",
+          "Drug Overdose",
+          "Adult",
+          "Fentanyl",
+          "Middle Aged",
+          "Rhode Island",
+          "Adolescent",
+          "Young Adult",
+          "Aged"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "A dergisi +6",
+          "öncelikli konu +4"
+        ],
+        "puan": 18,
+        "konular": [
+          "Toksikoloji"
+        ],
+        "eklendi": "2026-12-18",
+        "sayi": 20
+      },
+      {
+        "pmid": "43015817",
+        "baslik": "Sigh ventilation versus conventional protective ventilation in cardiac surgery: a proof-of-concept randomized controlled trial.",
+        "dergi": "Crit Care",
+        "doi": "10.1186/s13054-026-06251-y",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Clinical Trial, Phase II"
+        ],
+        "mesh": [
+          "Humans",
+          "Cardiac Surgical Procedures",
+          "Respiration, Artificial",
+          "Female",
+          "Aged",
+          "Male",
+          "Middle Aged",
+          "Tidal Volume",
+          "Ventilator-Induced Lung Injury",
+          "Proof of Concept Study"
+        ],
+        "yil": "2026",
+        "ay": "Aug",
+        "gun": "17",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "B dergisi +3",
+          "öncelikli konu +4"
+        ],
+        "puan": 15,
+        "konular": [
+          "Solunum"
+        ],
+        "eklendi": "2026-11-13",
+        "sayi": 20
+      },
+      {
+        "pmid": "43167898",
+        "baslik": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+        "dergi": "Crit Care",
+        "doi": "10.1186/s13054-026-05952-8",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Thiamine",
+          "Double-Blind Method",
+          "Diabetic Ketoacidosis",
+          "Female",
+          "Middle Aged",
+          "Male",
+          "Adult",
+          "Intensive Care Units",
+          "Length of Stay"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "10",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "B dergisi +3",
+          "öncelikli konu +4"
+        ],
+        "puan": 15,
+        "konular": [
+          "Metabolik"
+        ],
+        "eklendi": "2026-12-12",
+        "sayi": 20
+      }
+    ]
   }
 ]

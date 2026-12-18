@@ -3207,7 +3207,7 @@
       "Solunum"
     ],
     "eklendi": "2026-11-13",
-    "sayi": null
+    "sayi": 20
   },
   "43014822": {
     "pmid": "43014822",
@@ -5541,7 +5541,7 @@
       "Metabolik"
     ],
     "eklendi": "2026-12-12",
-    "sayi": null
+    "sayi": 20
   },
   "43167886": {
     "pmid": "43167886",
@@ -5895,5 +5895,349 @@
     "konular": [],
     "eklendi": "2026-12-12",
     "sayi": 19
+  },
+  "43207012": {
+    "pmid": "43207012",
+    "baslik": "Pulmonary herpesvirus reactivation in patients with persistent acute respiratory failure: a single-centre prospective observational cohort study.",
+    "dergi": "Crit Care",
+    "doi": "10.1186/s13054-026-06374-2",
+    "tipler": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Prospective Studies",
+      "Female",
+      "Male",
+      "Middle Aged",
+      "Virus Activation",
+      "Cohort Studies",
+      "Bronchoalveolar Lavage Fluid",
+      "Aged",
+      "Respiratory Insufficiency",
+      "Respiration, Artificial",
+      "Biomarkers",
+      "Herpes Simplex",
+      "Simplexvirus"
+    ],
+    "yil": "2026",
+    "ay": "Oct",
+    "gun": "08",
+    "gerekce": [
+      "Observational Study +1",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 8,
+    "konular": [
+      "Solunum"
+    ],
+    "eklendi": "2026-12-18",
+    "sayi": null
+  },
+  "43204811": {
+    "pmid": "43204811",
+    "baslik": "Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions.",
+    "dergi": "Neurology",
+    "doi": "10.1212/WNL.0000000000218894",
+    "tipler": [
+      "Journal Article",
+      "Multicenter Study",
+      "Comparative Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Thrombectomy",
+      "Vertebrobasilar Insufficiency",
+      "Endovascular Procedures",
+      "Aged",
+      "Male",
+      "Middle Aged",
+      "Registries",
+      "Ischemic Stroke",
+      "Treatment Outcome",
+      "Prospective Studies"
+    ],
+    "yil": "2027",
+    "ay": "Jan",
+    "gun": "12",
+    "gerekce": [
+      "Multicenter Study +2",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 9,
+    "konular": [
+      "Nöroloji"
+    ],
+    "eklendi": "2026-12-18",
+    "sayi": null
+  },
+  "43203477": {
+    "pmid": "43203477",
+    "baslik": "Food-Is-Medicine Intervention for DASH Adherence and Blood Pressure: The THRIVE Pilot Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.49504",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Middle Aged",
+      "Female",
+      "Pilot Projects",
+      "Male",
+      "Hypertension",
+      "Adult",
+      "Dietary Approaches To Stop Hypertension",
+      "Hispanic or Latino",
+      "Aged",
+      "Adherence Interventions",
+      "Black or African American",
+      "Patient Compliance",
+      "Blood Pressure",
+      "Maryland",
+      "Feasibility Studies",
+      "Adolescent",
+      "Young Adult"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2026-12-18",
+    "sayi": null
+  },
+  "43197445": {
+    "pmid": "43197445",
+    "baslik": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.48847",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Male",
+      "Female",
+      "Drug Overdose",
+      "Adult",
+      "Fentanyl",
+      "Middle Aged",
+      "Rhode Island",
+      "Adolescent",
+      "Young Adult",
+      "Aged"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 18,
+    "konular": [
+      "Toksikoloji"
+    ],
+    "eklendi": "2026-12-18",
+    "sayi": 20
+  },
+  "43191935": {
+    "pmid": "43191935",
+    "baslik": "Endovascular Thrombectomy vs Standard Medical Management for Acute Posterior Cerebral Artery Occlusion Stroke: A Multicenter Registry.",
+    "dergi": "Neurology",
+    "doi": "10.1212/WNL.0000000000218880",
+    "tipler": [
+      "Journal Article",
+      "Multicenter Study",
+      "Comparative Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Thrombectomy",
+      "Endovascular Procedures",
+      "Retrospective Studies",
+      "Registries",
+      "Male",
+      "Aged",
+      "Treatment Outcome",
+      "Middle Aged",
+      "Stroke",
+      "Ischemic Stroke"
+    ],
+    "yil": "2027",
+    "ay": "Jan",
+    "gun": "12",
+    "gerekce": [
+      "Multicenter Study +2",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 9,
+    "konular": [
+      "Nöroloji"
+    ],
+    "eklendi": "2026-12-18",
+    "sayi": null
+  },
+  "43191520": {
+    "pmid": "43191520",
+    "baslik": "Milrinone and Oxygenation in Congenital Diaphragmatic Hernia: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.49055",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Milrinone",
+      "Hernias, Diaphragmatic, Congenital",
+      "Infant, Newborn",
+      "Female",
+      "Male",
+      "Pilot Projects",
+      "Vasodilator Agents",
+      "Extracorporeal Membrane Oxygenation",
+      "Hypoxia",
+      "Respiratory Insufficiency",
+      "Treatment Outcome"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "Multicenter Study +2",
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 20,
+    "konular": [
+      "Solunum"
+    ],
+    "eklendi": "2026-12-18",
+    "sayi": 20
+  },
+  "43191139": {
+    "pmid": "43191139",
+    "baslik": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+    "dergi": "J Am Coll Cardiol",
+    "doi": "10.1016/j.jacc.2026.10.060",
+    "tipler": [
+      "Journal Article",
+      "Practice Guideline",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Cardiomyopathy, Hypertrophic",
+      "American Heart Association",
+      "United States",
+      "Cardiology"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "14",
+    "gerekce": [
+      "Practice Guideline +10",
+      "B dergisi +3"
+    ],
+    "puan": 13,
+    "konular": [],
+    "eklendi": "2026-12-18",
+    "sayi": 20
+  },
+  "43188364": {
+    "pmid": "43188364",
+    "baslik": "Racial Disparities in Naloxone Administration: A Retrospective Cohort Study.",
+    "dergi": "Acad Emerg Med",
+    "doi": "10.1111/acem.70454",
+    "tipler": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Naloxone",
+      "Retrospective Studies",
+      "Female",
+      "Narcotic Antagonists",
+      "Male",
+      "Adult",
+      "Healthcare Disparities",
+      "Emergency Service, Hospital",
+      "Opiate Overdose",
+      "Middle Aged",
+      "Emergency Medical Services",
+      "White People",
+      "Black or African American",
+      "Drug Overdose",
+      "White"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "",
+    "gerekce": [
+      "Observational Study +1",
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 11,
+    "konular": [
+      "Toksikoloji"
+    ],
+    "eklendi": "2026-12-18",
+    "sayi": null
+  },
+  "43187193": {
+    "pmid": "43187193",
+    "baslik": "Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
+    "dergi": "BMJ",
+    "doi": "10.1136/bmj-2026-101491",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Single-Blind Method",
+      "Female",
+      "Postoperative Nausea and Vomiting",
+      "Male",
+      "Anesthesia Recovery Period",
+      "Postoperative Pain",
+      "Ice",
+      "Middle Aged",
+      "Germany",
+      "Antiemetics",
+      "Aged",
+      "Adult",
+      "Patient Discharge"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "14",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2026-12-18",
+    "sayi": null
   }
 }
