@@ -2302,162 +2302,6 @@
     "eklendi": "2026-11-06",
     "sayi": 14
   },
-  "42986644": {
-    "pmid": "42986644",
-    "baslik": "Indoor Radon and Incident Heart Failure Among Postmenopausal Women.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.42391",
-    "tipler": [
-      "Journal Article",
-      "Observational Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Radon",
-      "Heart Failure",
-      "Postmenopause",
-      "Middle Aged",
-      "Air Pollution, Indoor",
-      "Prospective Studies",
-      "Aged",
-      "United States",
-      "Incidence",
-      "Environmental Exposure",
-      "Risk Factors"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "Observational Study +1",
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 11,
-    "konular": [
-      "Kardiyoloji"
-    ],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42983840": {
-    "pmid": "42983840",
-    "baslik": "Treatment and outcomes of difficult-to-treat Stenotrophomonas maltophilia pneumonia in the intensive care unit: a multinational retrospective cohort study.",
-    "dergi": "Crit Care",
-    "doi": "10.1186/s13054-026-06278-1",
-    "tipler": [
-      "Journal Article",
-      "Multicenter Study"
-    ],
-    "mesh": [
-      "Stenotrophomonas maltophilia",
-      "Retrospective Studies",
-      "Intensive Care Units",
-      "Humans",
-      "Anti-Bacterial Agents",
-      "Gram-Negative Bacterial Infections",
-      "Female",
-      "Male",
-      "Middle Aged",
-      "Aged",
-      "Treatment Outcome",
-      "Cohort Studies",
-      "Tigecycline",
-      "Pneumonia, Bacterial",
-      "Cefiderocol",
-      "Colistin"
-    ],
-    "yil": "2026",
-    "ay": "Aug",
-    "gun": "25",
-    "gerekce": [
-      "Multicenter Study +2",
-      "B dergisi +3",
-      "öncelikli konu +4"
-    ],
-    "puan": 9,
-    "konular": [
-      "Sepsis"
-    ],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42983831": {
-    "pmid": "42983831",
-    "baslik": "Severity and resource utilisation among trauma patients undergoing trauma team activation in four Danish trauma units: a prospective cohort study.",
-    "dergi": "Scand J Trauma Resusc Emerg Med",
-    "doi": "10.1186/s13049-026-01668-4",
-    "tipler": [
-      "Journal Article",
-      "Observational Study",
-      "Multicenter Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Male",
-      "Denmark",
-      "Female",
-      "Prospective Studies",
-      "Trauma Centers",
-      "Adult",
-      "Injury Severity Score",
-      "Wounds and Injuries",
-      "Middle Aged",
-      "Young Adult"
-    ],
-    "yil": "2026",
-    "ay": "Aug",
-    "gun": "08",
-    "gerekce": [
-      "Multicenter Study +2",
-      "Observational Study +1",
-      "B dergisi +3",
-      "öncelikli konu +4"
-    ],
-    "puan": 10,
-    "konular": [
-      "Travma"
-    ],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42983225": {
-    "pmid": "42983225",
-    "baslik": "Comparative Effectiveness of Haloperidol, Droperidol, and Ondansetron for Cannabinoid Hyperemesis Syndrome in the Emergency Department.",
-    "dergi": "Acad Emerg Med",
-    "doi": "10.1111/acem.70436",
-    "tipler": [
-      "Journal Article",
-      "Multicenter Study",
-      "Comparative Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Droperidol",
-      "Haloperidol",
-      "Retrospective Studies",
-      "Ondansetron",
-      "Antiemetics",
-      "Cannabinoid Hyperemesis Syndrome",
-      "Male",
-      "Emergency Service, Hospital",
-      "Female",
-      "Adult",
-      "Middle Aged"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "",
-    "gerekce": [
-      "Multicenter Study +2",
-      "A dergisi +6"
-    ],
-    "puan": 8,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
   "42982504": {
     "pmid": "42982504",
     "baslik": "Perioperative respiratory adverse events in children undergoing adenotonsillectomy with laryngeal mask airway versus endotracheal tube ventilation: multicentre, randomised controlled trial.",
@@ -2500,71 +2344,6 @@
     ],
     "eklendi": "2026-11-06",
     "sayi": 14
-  },
-  "42982479": {
-    "pmid": "42982479",
-    "baslik": "Interventions for adhesive capsulitis: systematic review and network meta-analysis of randomised controlled trials.",
-    "dergi": "BMJ",
-    "doi": "10.1136/bmj-2026-101057",
-    "tipler": [
-      "Journal Article",
-      "Systematic Review",
-      "Network Meta-Analysis"
-    ],
-    "mesh": [
-      "Humans",
-      "Bursitis",
-      "Randomized Controlled Trials as Topic",
-      "Range of Motion, Articular",
-      "Extracorporeal Shockwave Therapy",
-      "Treatment Outcome"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "04",
-    "gerekce": [
-      "Systematic Review +6",
-      "A dergisi +6"
-    ],
-    "puan": 12,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42981570": {
-    "pmid": "42981570",
-    "baslik": "Intravenous Thrombolysis for Acute Ischemic Stroke - New Directions.",
-    "dergi": "N Engl J Med",
-    "doi": "10.1056/NEJMra2519017",
-    "tipler": [
-      "Journal Article",
-      "Review"
-    ],
-    "mesh": [
-      "Humans",
-      "Thrombolytic Therapy",
-      "Fibrinolytic Agents",
-      "Tissue Plasminogen Activator",
-      "Ischemic Stroke",
-      "Thrombectomy",
-      "Tenecteplase",
-      "Stroke",
-      "Brain Ischemia",
-      "Administration, Intravenous"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "05",
-    "gerekce": [
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 10,
-    "konular": [
-      "Nöroloji"
-    ],
-    "eklendi": "2026-11-06",
-    "sayi": null
   },
   "42981569": {
     "pmid": "42981569",
@@ -2646,143 +2425,6 @@
     "eklendi": "2026-11-06",
     "sayi": 14
   },
-  "42981095": {
-    "pmid": "42981095",
-    "baslik": "Generative Artificial Intelligence and Maternal Health Outcomes in Pregnant and Postpartum Individuals: A Randomized Clinical Trial.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.41062",
-    "tipler": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Pregnancy",
-      "Adult",
-      "Generative Artificial Intelligence",
-      "Postpartum Period",
-      "Maternal Health",
-      "Anxiety",
-      "United States"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "Randomized Controlled Trial +8",
-      "A dergisi +6"
-    ],
-    "puan": 14,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42981094": {
-    "pmid": "42981094",
-    "baslik": "Gestational Age- and Altitude-Specific Hemoglobin Thresholds and Candidate Windows for Preterm Birth.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.42037",
-    "tipler": [
-      "Journal Article",
-      "Multicenter Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Altitude",
-      "Pregnancy",
-      "Premature Birth",
-      "Hemoglobins",
-      "Gestational Age",
-      "Retrospective Studies",
-      "Adult",
-      "China",
-      "Infant, Newborn",
-      "Biomarkers",
-      "Risk Factors"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "Multicenter Study +2",
-      "A dergisi +6"
-    ],
-    "puan": 8,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42981093": {
-    "pmid": "42981093",
-    "baslik": "Overall Survival in Adults With Acute Myeloid Leukemia Initiating Quizartinib vs Midostaurin With Chemotherapy.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.42122",
-    "tipler": [
-      "Journal Article",
-      "Multicenter Study",
-      "Comparative Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Phenylurea Compounds",
-      "Leukemia, Myeloid, Acute",
-      "Retrospective Studies",
-      "Benzothiazoles",
-      "Male",
-      "Staurosporine",
-      "Middle Aged",
-      "fms-Like Tyrosine Kinase 3",
-      "Aged",
-      "Adult",
-      "Antineoplastic Agents"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "Multicenter Study +2",
-      "A dergisi +6"
-    ],
-    "puan": 8,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42975907": {
-    "pmid": "42975907",
-    "baslik": "Managing Small Intestinal Bacterial Overgrowth in Pediatric Short Bowel Syndrome: A Consensus Statement.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.41939",
-    "tipler": [
-      "Journal Article",
-      "Consensus Statement"
-    ],
-    "mesh": [
-      "Humans",
-      "Short Bowel Syndrome",
-      "Intestine, Small",
-      "Child",
-      "Anti-Bacterial Agents",
-      "Delphi Technique",
-      "Blind Loop Syndrome"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 10,
-    "konular": [
-      "Sepsis"
-    ],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
   "42975901": {
     "pmid": "42975901",
     "baslik": "Early Metformin Initiation and Glycemic Outcomes in Gestational Diabetes: A Secondary Analysis of a Randomized Clinical Trial.",
@@ -2820,165 +2462,6 @@
     "konular": [],
     "eklendi": "2026-11-06",
     "sayi": 14
-  },
-  "42975900": {
-    "pmid": "42975900",
-    "baslik": "Spousal Traumatic Brain Injury and Risk of Mortality, Dementia, and Cardiovascular Events.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.41851",
-    "tipler": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Brain Injuries, Traumatic",
-      "Dementia",
-      "Male",
-      "Cardiovascular Diseases",
-      "Prospective Studies",
-      "Aged",
-      "Spouses",
-      "Middle Aged",
-      "Risk Factors",
-      "United States"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 10,
-    "konular": [
-      "Travma"
-    ],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42975406": {
-    "pmid": "42975406",
-    "baslik": "Full-Service Mobile Food Markets and Dietary Quality in Low-Income Housing Communities: A Randomized Clinical Trial.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.46816",
-    "tipler": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-    ],
-    "mesh": [
-      "Adult",
-      "Female",
-      "Humans",
-      "Male",
-      "Middle Aged",
-      "Diet, Healthy",
-      "Food Markets",
-      "Food Supply",
-      "Housing",
-      "Minnesota",
-      "Poverty",
-      "Vegetables"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "Randomized Controlled Trial +8",
-      "A dergisi +6"
-    ],
-    "puan": 14,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42970749": {
-    "pmid": "42970749",
-    "baslik": "Germline Genetic Variants and Epilepsy Surgery Response: Individual Participant Pooled Analysis of 272 Patients.",
-    "dergi": "Neurology",
-    "doi": "10.1212/WNL.0000000000218687",
-    "tipler": [
-      "Journal Article",
-      "Systematic Review"
-    ],
-    "mesh": [
-      "Humans",
-      "Epilepsy",
-      "Germ-Line Mutation",
-      "Female",
-      "Child",
-      "Male",
-      "Treatment Outcome",
-      "Child, Preschool",
-      "Adolescent",
-      "Genetic Testing"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "24",
-    "gerekce": [
-      "Systematic Review +6",
-      "B dergisi +3"
-    ],
-    "puan": 9,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42970293": {
-    "pmid": "42970293",
-    "baslik": "Caring Contacts and Suicidality Among American Indian and Alaska Native Communities: A Randomized Clinical Trial.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.39023",
-    "tipler": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-    ],
-    "mesh": [
-      "Adult",
-      "Female",
-      "Humans",
-      "Male",
-      "Middle Aged",
-      "Alaska",
-      "American Indian or Alaska Native",
-      "Suicidal Ideation",
-      "Suicide Prevention",
-      "Suicide, Attempted"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "Randomized Controlled Trial +8",
-      "A dergisi +6"
-    ],
-    "puan": 14,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
-  },
-  "42970124": {
-    "pmid": "42970124",
-    "baslik": "Sodium bicarbonate therapy for metabolic acidosis in critically ill patients: a Bayesian systematic review and meta-analysis of randomised controlled trials.",
-    "dergi": "Intensive Care Med",
-    "doi": "10.1007/s00134-026-08602-3",
-    "tipler": [
-      "Journal Article",
-      "Systematic Review"
-    ],
-    "mesh": [],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "Systematic Review +6",
-      "A dergisi +6"
-    ],
-    "puan": 12,
-    "konular": [],
-    "eklendi": "2026-11-06",
-    "sayi": null
   },
   "43023610": {
     "pmid": "43023610",
@@ -3546,7 +3029,7 @@
     "puan": 14,
     "konular": [],
     "eklendi": "2026-11-13",
-    "sayi": null
+    "sayi": 21
   },
   "43007673": {
     "pmid": "43007673",
@@ -4400,7 +3883,7 @@
       "Solunum"
     ],
     "eklendi": "2026-11-20",
-    "sayi": null
+    "sayi": 21
   },
   "43038487": {
     "pmid": "43038487",
@@ -6239,5 +5722,407 @@
     "konular": [],
     "eklendi": "2026-12-18",
     "sayi": null
+  },
+  "43240050": {
+    "pmid": "43240050",
+    "baslik": "Two-Year Neurologic Recovery Trajectory Following Pediatric Arterial Ischemic Stroke.",
+    "dergi": "Neurology",
+    "doi": "10.1212/WNL.0000000000218873",
+    "tipler": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Child",
+      "Adolescent",
+      "Male",
+      "Recovery of Function",
+      "Ischemic Stroke",
+      "Child, Preschool",
+      "Infant",
+      "Retrospective Studies",
+      "Longitudinal Studies",
+      "Registries",
+      "Infant, Newborn",
+      "Risk Factors",
+      "Brain Ischemia"
+    ],
+    "yil": "2027",
+    "ay": "Feb",
+    "gun": "09",
+    "gerekce": [
+      "Observational Study +1",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 8,
+    "konular": [
+      "Nöroloji"
+    ],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43231485": {
+    "pmid": "43231485",
+    "baslik": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.50249",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Equivalence Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Adolescent",
+      "Papillomavirus Vaccines",
+      "Young Adult",
+      "Adult",
+      "Papillomavirus Infections",
+      "Single-Blind Method",
+      "Immunization Schedule",
+      "Human Papillomavirus Viruses",
+      "Antibodies, Viral",
+      "Immunogenicity, Vaccine"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43231484": {
+    "pmid": "43231484",
+    "baslik": "Chemoradiotherapy With or Without Nimotuzumab for Locally Advanced Cervical Squamous Cell Carcinoma: A Phase 3 Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.50258",
+    "tipler": [
+      "Journal Article",
+      "Clinical Trial, Phase III",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Antibodies, Monoclonal, Humanized",
+      "Uterine Cervical Neoplasms",
+      "Chemoradiotherapy",
+      "Middle Aged",
+      "Carcinoma, Squamous Cell",
+      "Adult",
+      "China",
+      "Antineoplastic Agents, Immunological",
+      "Cisplatin",
+      "Progression-Free Survival"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "Multicenter Study +2",
+      "A dergisi +6"
+    ],
+    "puan": 16,
+    "konular": [],
+    "eklendi": "2026-12-25",
+    "sayi": 21
+  },
+  "43229323": {
+    "pmid": "43229323",
+    "baslik": "Association of inter-clinician diagnostic disagreement with increased mortality among patients with septic shock: a retrospective cohort study.",
+    "dergi": "Crit Care",
+    "doi": "10.1186/s13054-026-06384-0",
+    "tipler": [
+      "Journal Article",
+      "Multicenter Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Shock, Septic",
+      "Retrospective Studies",
+      "Female",
+      "Cohort Studies",
+      "Male",
+      "Aged",
+      "Middle Aged",
+      "Intensive Care Units",
+      "Logistic Models",
+      "Organ Dysfunction Scores"
+    ],
+    "yil": "2026",
+    "ay": "Oct",
+    "gun": "29",
+    "gerekce": [
+      "Multicenter Study +2",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 9,
+    "konular": [
+      "Sepsis"
+    ],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43229271": {
+    "pmid": "43229271",
+    "baslik": "Comparison of cefepime versus piperacillin-tazobactam or meropenem for risk for delirium and neurotoxicity among patients hospitalized for acute infection: two target trial emulation studies.",
+    "dergi": "Crit Care",
+    "doi": "10.1186/s13054-026-06438-3",
+    "tipler": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Cefepime",
+      "Meropenem",
+      "Delirium",
+      "Retrospective Studies",
+      "Female",
+      "Aged",
+      "Male",
+      "Anti-Bacterial Agents",
+      "Middle Aged",
+      "Piperacillin, Tazobactam Drug Combination",
+      "Neurotoxicity Syndromes",
+      "Cohort Studies",
+      "Third Generation Cephalosporins",
+      "Adult",
+      "Hospitalization"
+    ],
+    "yil": "2026",
+    "ay": "Nov",
+    "gun": "09",
+    "gerekce": [
+      "Observational Study +1",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 8,
+    "konular": [
+      "Sepsis"
+    ],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43228259": {
+    "pmid": "43228259",
+    "baslik": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+    "dergi": "Chest",
+    "doi": "10.1016/j.chest.2026.11.048",
+    "tipler": [
+      "Journal Article",
+      "Practice Guideline"
+    ],
+    "mesh": [],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "22",
+    "gerekce": [
+      "Practice Guideline +10",
+      "B dergisi +3"
+    ],
+    "puan": 13,
+    "konular": [],
+    "eklendi": "2026-12-25",
+    "sayi": 21
+  },
+  "43226991": {
+    "pmid": "43226991",
+    "baslik": "Present-Centered Therapy vs Trauma-Focused Therapy for Co-Occurring PTSD and Substance Use Disorders: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.50183",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Stress Disorders, Post-Traumatic",
+      "Substance-Related Disorders",
+      "Male",
+      "Veterans",
+      "Female",
+      "Middle Aged",
+      "Adult",
+      "Treatment Outcome",
+      "United States",
+      "Psychotherapy"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43224469": {
+    "pmid": "43224469",
+    "baslik": "Inaccuracy in estimating dynamic respiratory variables under static conditions: the case of peak expiratory flow (and possibly alveolar pressure).",
+    "dergi": "Crit Care",
+    "doi": "10.1186/s13054-026-06368-0",
+    "tipler": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Peak Expiratory Flow Rate",
+      "Prospective Studies",
+      "Female",
+      "Male",
+      "Respiration, Artificial",
+      "Aged",
+      "Middle Aged",
+      "Pulmonary Alveoli",
+      "Airway Resistance"
+    ],
+    "yil": "2026",
+    "ay": "Oct",
+    "gun": "01",
+    "gerekce": [
+      "Observational Study +1",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 8,
+    "konular": [
+      "Solunum"
+    ],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43224421": {
+    "pmid": "43224421",
+    "baslik": "What is the impact of mechanical circulatory support on outcomes in post-infarction ventricular septal rupture with cardiogenic shock? A systematic review.",
+    "dergi": "Crit Care",
+    "doi": "10.1186/s13054-026-06339-5",
+    "tipler": [
+      "Systematic Review",
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Shock, Cardiogenic",
+      "Ventricular Septal Rupture",
+      "Intra-Aortic Balloon Pumping",
+      "Myocardial Infarction",
+      "Hospital Mortality"
+    ],
+    "yil": "2026",
+    "ay": "Oct",
+    "gun": "01",
+    "gerekce": [
+      "Systematic Review +6",
+      "B dergisi +3",
+      "öncelikli konu +4"
+    ],
+    "puan": 13,
+    "konular": [
+      "Kardiyoloji"
+    ],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43213265": {
+    "pmid": "43213265",
+    "baslik": "Differences in Emergency Department Disposition and Injury Setting Between Pediatric and Adult Electric Bicycle, Electric Scooter, and Hoverboard Injuries.",
+    "dergi": "Acad Emerg Med",
+    "doi": "10.1111/acem.70456",
+    "tipler": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Retrospective Studies",
+      "Emergency Service, Hospital",
+      "Female",
+      "Child",
+      "Cross-Sectional Studies",
+      "Adult",
+      "Adolescent",
+      "Male",
+      "Emergency Room Visits",
+      "Child, Preschool",
+      "United States",
+      "Bicycling",
+      "Infant",
+      "Young Adult",
+      "Middle Aged",
+      "Age Factors",
+      "Aged",
+      "Wounds and Injuries",
+      "Electric Injuries"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "",
+    "gerekce": [
+      "Observational Study +1",
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 11,
+    "konular": [
+      "Travma"
+    ],
+    "eklendi": "2026-12-25",
+    "sayi": null
+  },
+  "43210545": {
+    "pmid": "43210545",
+    "baslik": "Quality Improvement Collaborative for Pediatric Hypertension Care: A Stepped-Wedge, Cluster-Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.49784",
+    "tipler": [
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Adolescent",
+      "Child",
+      "Female",
+      "Humans",
+      "Male",
+      "Adherence Interventions",
+      "COVID-19",
+      "Guideline Adherence",
+      "Hypertension",
+      "Pediatrics",
+      "Primary Health Care",
+      "Quality Improvement"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "Multicenter Study +2",
+      "A dergisi +6"
+    ],
+    "puan": 16,
+    "konular": [],
+    "eklendi": "2026-12-25",
+    "sayi": 21
   }
 }

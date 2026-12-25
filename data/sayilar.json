@@ -3703,5 +3703,179 @@
         "sayi": 20
       }
     ]
+  },
+  {
+    "no": 21,
+    "tarih": "2026-12-25",
+    "kayitlar": [
+      {
+        "pmid": "43228259",
+        "baslik": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+        "dergi": "Chest",
+        "doi": "10.1016/j.chest.2026.11.048",
+        "tipler": [
+          "Journal Article",
+          "Practice Guideline"
+        ],
+        "mesh": [],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "22",
+        "gerekce": [
+          "Practice Guideline +10",
+          "B dergisi +3"
+        ],
+        "puan": 13,
+        "konular": [],
+        "eklendi": "2026-12-25",
+        "sayi": 21
+      },
+      {
+        "pmid": "43231484",
+        "baslik": "Chemoradiotherapy With or Without Nimotuzumab for Locally Advanced Cervical Squamous Cell Carcinoma: A Phase 3 Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.50258",
+        "tipler": [
+          "Journal Article",
+          "Clinical Trial, Phase III",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Female",
+          "Antibodies, Monoclonal, Humanized",
+          "Uterine Cervical Neoplasms",
+          "Chemoradiotherapy",
+          "Middle Aged",
+          "Carcinoma, Squamous Cell",
+          "Adult",
+          "China",
+          "Antineoplastic Agents, Immunological",
+          "Cisplatin",
+          "Progression-Free Survival"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-12-25",
+        "sayi": 21
+      },
+      {
+        "pmid": "43210545",
+        "baslik": "Quality Improvement Collaborative for Pediatric Hypertension Care: A Stepped-Wedge, Cluster-Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.49784",
+        "tipler": [
+          "Journal Article",
+          "Multicenter Study",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Adolescent",
+          "Child",
+          "Female",
+          "Humans",
+          "Male",
+          "Adherence Interventions",
+          "COVID-19",
+          "Guideline Adherence",
+          "Hypertension",
+          "Pediatrics",
+          "Primary Health Care",
+          "Quality Improvement"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2026-12-25",
+        "sayi": 21
+      },
+      {
+        "pmid": "43040521",
+        "baslik": "Ventilator-circuit configurations for noninvasive ventilation in infants with acute respiratory failure: a randomized crossover trial.",
+        "dergi": "Crit Care",
+        "doi": "10.1186/s13054-026-06447-2",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Cross-Over Studies",
+          "Noninvasive Ventilation",
+          "Infant",
+          "Female",
+          "Male",
+          "Respiratory Insufficiency",
+          "Patient-Ventilator Asynchrony",
+          "Equipment Design",
+          "Ventilators, Mechanical"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "10",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "B dergisi +3",
+          "öncelikli konu +4"
+        ],
+        "puan": 15,
+        "konular": [
+          "Solunum"
+        ],
+        "eklendi": "2026-11-20",
+        "sayi": 21
+      },
+      {
+        "pmid": "43007675",
+        "baslik": "Inhaled Corticosteroids and Sickle Cell Disease Severity in Adults Without Asthma: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.42232",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Anemia, Sickle Cell",
+          "Female",
+          "Adult",
+          "Administration, Inhalation",
+          "Male",
+          "Mometasone Furoate",
+          "Severity of Illness Index",
+          "Adrenal Cortex Hormones",
+          "Vascular Cell Adhesion Molecule-1",
+          "Asthma",
+          "Middle Aged"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "A dergisi +6"
+        ],
+        "puan": 14,
+        "konular": [],
+        "eklendi": "2026-11-13",
+        "sayi": 21
+      }
+    ]
   }
 ]
