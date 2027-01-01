@@ -2463,42 +2463,6 @@
     "eklendi": "2026-11-06",
     "sayi": 14
   },
-  "43023610": {
-    "pmid": "43023610",
-    "baslik": "Spontaneous Posture at Emergency Department Arrival as a Behavioral Signal of Acute Coronary Syndrome: A Prospective Study.",
-    "dergi": "Acad Emerg Med",
-    "doi": "10.1111/acem.70443",
-    "tipler": [
-      "Journal Article",
-      "Observational Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Acute Coronary Syndrome",
-      "Posture",
-      "Prospective Studies",
-      "Female",
-      "Emergency Service, Hospital",
-      "Male",
-      "Middle Aged",
-      "Aged",
-      "Risk Assessment"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "",
-    "gerekce": [
-      "Observational Study +1",
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 11,
-    "konular": [
-      "Kardiyoloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
   "43020520": {
     "pmid": "43020520",
     "baslik": "Effect of intensive blood pressure control on cognitive outcomes and brain structures in adults with type 2 diabetes: prespecified analysis of secondary outcomes of BPROAD randomised controlled trial.",
@@ -2734,39 +2698,6 @@
     "eklendi": "2026-11-13",
     "sayi": 16
   },
-  "43014818": {
-    "pmid": "43014818",
-    "baslik": "Changes in pregabalin use and overdose after government interventions and media coverage: retrospective observational study.",
-    "dergi": "BMJ",
-    "doi": "10.1136/bmj-2026-101021",
-    "tipler": [
-      "Journal Article",
-      "Observational Study"
-    ],
-    "mesh": [
-      "Pregabalin",
-      "Drug Overdose",
-      "Humans",
-      "Retrospective Studies",
-      "Australia",
-      "Media Exposure",
-      "Poison Control Centers"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "11",
-    "gerekce": [
-      "Observational Study +1",
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 11,
-    "konular": [
-      "Toksikoloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
   "43013818": {
     "pmid": "43013818",
     "baslik": "Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.",
@@ -2857,145 +2788,6 @@
     "eklendi": "2026-11-13",
     "sayi": 15
   },
-  "43013308": {
-    "pmid": "43013308",
-    "baslik": "Importance of Angina Pectoris by Coronary Artery Disease Severity.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.43292",
-    "tipler": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Angina Pectoris",
-      "Coronary Artery Disease",
-      "Severity of Illness Index",
-      "Middle Aged",
-      "Male",
-      "Sweden",
-      "Aged",
-      "Computed Tomography Angiography",
-      "Prognosis",
-      "Cohort Studies",
-      "Myocardial Infarction",
-      "Coronary Angiography"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 10,
-    "konular": [
-      "Kardiyoloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
-  "43009991": {
-    "pmid": "43009991",
-    "baslik": "Non-urgent emergency department utilization in adults: a systematic review of associated factors across diverse health systems.",
-    "dergi": "Scand J Trauma Resusc Emerg Med",
-    "doi": "10.1186/s13049-026-01672-8",
-    "tipler": [
-      "Journal Article",
-      "Systematic Review"
-    ],
-    "mesh": [
-      "Adult",
-      "Humans",
-      "Emergency Room Visits",
-      "Emergency Service, Hospital"
-    ],
-    "yil": "2026",
-    "ay": "Aug",
-    "gun": "13",
-    "gerekce": [
-      "Systematic Review +6",
-      "B dergisi +3"
-    ],
-    "puan": 9,
-    "konular": [],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
-  "43008260": {
-    "pmid": "43008260",
-    "baslik": "Severity-Based Triage for Direct Transportation to Nearest Comprehensive Stroke Center: A Systematic Review and Meta-Analysis.",
-    "dergi": "Neurology",
-    "doi": "10.1212/WNL.0000000000218473",
-    "tipler": [
-      "Journal Article",
-      "Systematic Review",
-      "Meta-Analysis"
-    ],
-    "mesh": [
-      "Humans",
-      "Endovascular Procedures",
-      "Ischemic Stroke",
-      "Severity of Illness Index",
-      "Stroke",
-      "Thrombectomy",
-      "Thrombolytic Therapy",
-      "Transportation of Patients",
-      "Triage"
-    ],
-    "yil": "2026",
-    "ay": "Dec",
-    "gun": "08",
-    "gerekce": [
-      "Systematic Review +6",
-      "B dergisi +3",
-      "öncelikli konu +4"
-    ],
-    "puan": 13,
-    "konular": [
-      "Nöroloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
-  "43008256": {
-    "pmid": "43008256",
-    "baslik": "Association of Prethrombectomy Hemorrhagic Infarction on MRI With Further Transformation and Functional Outcomes: A Multicenter Study.",
-    "dergi": "Neurology",
-    "doi": "10.1212/WNL.0000000000218742",
-    "tipler": [
-      "Journal Article",
-      "Multicenter Study"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Male",
-      "Aged",
-      "Retrospective Studies",
-      "Magnetic Resonance Imaging",
-      "Cerebral Hemorrhage",
-      "Middle Aged",
-      "Aged, 80 and over",
-      "Thrombectomy",
-      "Treatment Outcome",
-      "Ischemic Stroke"
-    ],
-    "yil": "2026",
-    "ay": "Dec",
-    "gun": "08",
-    "gerekce": [
-      "Multicenter Study +2",
-      "B dergisi +3",
-      "öncelikli konu +4"
-    ],
-    "puan": 9,
-    "konular": [
-      "Nöroloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
   "43007675": {
     "pmid": "43007675",
     "baslik": "Inhaled Corticosteroids and Sickle Cell Disease Severity in Adults Without Asthma: A Randomized Clinical Trial.",
@@ -3030,122 +2822,6 @@
     "konular": [],
     "eklendi": "2026-11-13",
     "sayi": 21
-  },
-  "43007673": {
-    "pmid": "43007673",
-    "baslik": "High-Sensitivity Troponin Pathway and Emergency Department Length of Stay.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.42980",
-    "tipler": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Length of Stay",
-      "Emergency Service, Hospital",
-      "Retrospective Studies",
-      "Middle Aged",
-      "Troponin",
-      "Acute Coronary Syndrome",
-      "Male",
-      "Quality Improvement",
-      "Aged",
-      "Electronic Health Records",
-      "Critical Pathways",
-      "Adult",
-      "Chest Pain"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 10,
-    "konular": [
-      "Kardiyoloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
-  "43007672": {
-    "pmid": "43007672",
-    "baslik": "Opioid Use and Overdose in Patients With Solid Tumor Cancers.",
-    "dergi": "JAMA Netw Open",
-    "doi": "10.1001/jamanetworkopen.2026.42997",
-    "tipler": [
-      "Journal Article"
-    ],
-    "mesh": [
-      "Humans",
-      "Female",
-      "Neoplasms",
-      "Analgesics, Opioid",
-      "Middle Aged",
-      "Ontario",
-      "Male",
-      "Retrospective Studies",
-      "Adult",
-      "Opiate Overdose",
-      "Drug Overdose",
-      "Aged"
-    ],
-    "yil": "2026",
-    "ay": "Nov",
-    "gun": "02",
-    "gerekce": [
-      "A dergisi +6",
-      "öncelikli konu +4"
-    ],
-    "puan": 10,
-    "konular": [
-      "Toksikoloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
-  },
-  "43002720": {
-    "pmid": "43002720",
-    "baslik": "Sex Differences in Blood Pressure Dynamics and Outcomes After Endovascular Thrombectomy.",
-    "dergi": "Neurology",
-    "doi": "10.1212/WNL.0000000000218703",
-    "tipler": [
-      "Journal Article",
-      "Observational Study"
-    ],
-    "mesh": [
-      "Aged",
-      "Female",
-      "Humans",
-      "Male",
-      "Middle Aged",
-      "Blood Pressure",
-      "Endovascular Procedures",
-      "Ischemic Stroke",
-      "Sex Characteristics",
-      "Thrombectomy",
-      "Treatment Effect Heterogeneity",
-      "Treatment Outcome",
-      "Multicenter Studies as Topic",
-      "Randomized Controlled Trials as Topic",
-      "Pragmatic Clinical Trials as Topic"
-    ],
-    "yil": "2026",
-    "ay": "Dec",
-    "gun": "08",
-    "gerekce": [
-      "Observational Study +1",
-      "B dergisi +3",
-      "öncelikli konu +4"
-    ],
-    "puan": 8,
-    "konular": [
-      "Nöroloji"
-    ],
-    "eklendi": "2026-11-13",
-    "sayi": null
   },
   "43058869": {
     "pmid": "43058869",
@@ -3279,7 +2955,7 @@
     "puan": 14,
     "konular": [],
     "eklendi": "2026-11-20",
-    "sayi": null
+    "sayi": 22
   },
   "43056114": {
     "pmid": "43056114",
@@ -4517,7 +4193,7 @@
     "puan": 14,
     "konular": [],
     "eklendi": "2026-11-28",
-    "sayi": null
+    "sayi": 22
   },
   "43074020": {
     "pmid": "43074020",
@@ -4582,7 +4258,7 @@
     "puan": 14,
     "konular": [],
     "eklendi": "2026-11-28",
-    "sayi": null
+    "sayi": 22
   },
   "43071379": {
     "pmid": "43071379",
@@ -6124,5 +5800,359 @@
     "konular": [],
     "eklendi": "2026-12-25",
     "sayi": 21
+  },
+  "43263183": {
+    "pmid": "43263183",
+    "baslik": "Management of lipid disorders.",
+    "dergi": "Lancet",
+    "doi": "10.1016/S0140-6736(26)01670-3",
+    "tipler": [
+      "Journal Article",
+      "Review"
+    ],
+    "mesh": [
+      "Humans",
+      "Hypolipidemic Agents",
+      "Myocardial Infarction",
+      "Stroke",
+      "Practice Guidelines as Topic",
+      "Dyslipidemias",
+      "Cholesterol, LDL"
+    ],
+    "yil": "2027",
+    "ay": "Jan",
+    "gun": "02",
+    "gerekce": [
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 10,
+    "konular": [
+      "Kardiyoloji",
+      "Nöroloji"
+    ],
+    "eklendi": "2027-01-01",
+    "sayi": null
+  },
+  "43258102": {
+    "pmid": "43258102",
+    "baslik": "Zidesamtinib in Previously Treated ROS1 Fusion-Positive Non-Small-Cell Lung Cancer.",
+    "dergi": "N Engl J Med",
+    "doi": "10.1056/NEJMoa2511031",
+    "tipler": [
+      "Journal Article",
+      "Clinical Trial, Phase II",
+      "Multicenter Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Lung Neoplasms",
+      "Protein-Tyrosine Kinases",
+      "Female",
+      "Proto-Oncogene Proteins",
+      "Male",
+      "Protein Kinase Inhibitors",
+      "Middle Aged",
+      "Aged",
+      "Adult",
+      "Aged, 80 and over",
+      "Antineoplastic Agents",
+      "Tyrosine Kinase Inhibitors",
+      "Aminopyridines",
+      "Progression-Free Survival"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "31",
+    "gerekce": [
+      "Multicenter Study +2",
+      "A dergisi +6"
+    ],
+    "puan": 8,
+    "konular": [],
+    "eklendi": "2027-01-01",
+    "sayi": null
+  },
+  "43257622": {
+    "pmid": "43257622",
+    "baslik": "Patient Experience and Outcomes With Silicone vs Nonsilicone Ureteral Stents After Ureteroscopy: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.50823",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study",
+      "Comparative Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Ureteroscopy",
+      "Stents",
+      "Male",
+      "Middle Aged",
+      "Silicones",
+      "Patient Reported Outcome Measures",
+      "Patient Satisfaction",
+      "Postoperative Pain",
+      "Aged",
+      "Ureter",
+      "Pain Measurement",
+      "Adult",
+      "Treatment Outcome"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "Multicenter Study +2",
+      "A dergisi +6"
+    ],
+    "puan": 16,
+    "konular": [],
+    "eklendi": "2027-01-01",
+    "sayi": 22
+  },
+  "43257620": {
+    "pmid": "43257620",
+    "baslik": "Virtual Care and Avoided Carbon Emissions Among Adults With Chronic Diseases.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.51094",
+    "tipler": [
+      "Journal Article"
+    ],
+    "mesh": [
+      "Humans",
+      "Male",
+      "Female",
+      "Ontario",
+      "Aged",
+      "Retrospective Studies",
+      "Chronic Disease",
+      "Middle Aged",
+      "COVID-19",
+      "Telemedicine",
+      "Dementia",
+      "Diabetes Mellitus",
+      "Adult",
+      "SARS-CoV-2",
+      "Heart Failure",
+      "Digital Health",
+      "Aged, 80 and over",
+      "Carbon Dioxide",
+      "Travel"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 10,
+    "konular": [
+      "Kardiyoloji"
+    ],
+    "eklendi": "2027-01-01",
+    "sayi": null
+  },
+  "43253169": {
+    "pmid": "43253169",
+    "baslik": "Low- vs Standard-Dose Intravenous Ketorolac for Acute Pain in Children: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.50730",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Equivalence Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Child",
+      "Ketorolac",
+      "Female",
+      "Acute Pain",
+      "Adolescent",
+      "Male",
+      "Anti-Inflammatory Agents, Non-Steroidal",
+      "Double-Blind Method",
+      "Pain Measurement",
+      "Dose-Response Relationship, Drug",
+      "Canada",
+      "Treatment Outcome",
+      "Administration, Intravenous"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2027-01-01",
+    "sayi": null
+  },
+  "43253166": {
+    "pmid": "43253166",
+    "baslik": "Air Emergency Medical Transportation and Debt After Traumatic Injuries Before the No Surprises Act.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.50860",
+    "tipler": [
+      "Journal Article"
+    ],
+    "mesh": [
+      "Humans",
+      "Air Ambulances",
+      "Female",
+      "Retrospective Studies",
+      "Wounds and Injuries",
+      "Medical Debt",
+      "Male",
+      "Adult",
+      "Middle Aged",
+      "Michigan",
+      "Transportation of Patients",
+      "Emergency Medical Services"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "A dergisi +6",
+      "öncelikli konu +4"
+    ],
+    "puan": 10,
+    "konular": [
+      "Travma"
+    ],
+    "eklendi": "2027-01-01",
+    "sayi": null
+  },
+  "43252786": {
+    "pmid": "43252786",
+    "baslik": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial.",
+    "dergi": "Acad Emerg Med",
+    "doi": "10.1111/acem.70461",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Pragmatic Clinical Trial",
+      "Comparative Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Fractures, Bone",
+      "Clavicle",
+      "Male",
+      "Analgesics, Opioid",
+      "Adult",
+      "Pain Measurement",
+      "Ultrasonography, Interventional",
+      "Female",
+      "Pain Management",
+      "Nerve Block",
+      "Anesthetics, Local",
+      "Middle Aged",
+      "Fentanyl",
+      "Lidocaine",
+      "Treatment Outcome",
+      "Ropivacaine",
+      "India",
+      "Emergency Service, Hospital",
+      "Amides"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2027-01-01",
+    "sayi": null
+  },
+  "43245249": {
+    "pmid": "43245249",
+    "baslik": "Integrated Acupuncture for Moderate Depression: A Randomized Clinical Trial.",
+    "dergi": "JAMA Netw Open",
+    "doi": "10.1001/jamanetworkopen.2026.50331",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "mesh": [
+      "Humans",
+      "Female",
+      "Acupuncture Therapy",
+      "Adult",
+      "Middle Aged",
+      "Sertraline",
+      "Male",
+      "Treatment Outcome",
+      "Depression",
+      "China",
+      "Adolescent",
+      "Antidepressive Agents",
+      "Young Adult",
+      "Combined Modality Therapy",
+      "Aged"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "01",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "Multicenter Study +2",
+      "A dergisi +6"
+    ],
+    "puan": 16,
+    "konular": [],
+    "eklendi": "2027-01-01",
+    "sayi": 22
+  },
+  "43242112": {
+    "pmid": "43242112",
+    "baslik": "A Pilot Trial of A Decision Aid to Facilitate Shared Decision-Making for CT Scan in Suspected Renal Colic.",
+    "dergi": "Acad Emerg Med",
+    "doi": "10.1111/acem.70458",
+    "tipler": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "mesh": [
+      "Humans",
+      "Pilot Projects",
+      "Female",
+      "Renal Colic",
+      "Male",
+      "Adult",
+      "Middle Aged",
+      "Tomography, X-Ray Computed",
+      "Decision Support Techniques",
+      "Decision Making, Shared",
+      "Adolescent",
+      "Kidney Calculi",
+      "Young Adult",
+      "Feasibility Studies",
+      "Radiation Exposure"
+    ],
+    "yil": "2026",
+    "ay": "Dec",
+    "gun": "",
+    "gerekce": [
+      "Randomized Controlled Trial +8",
+      "A dergisi +6"
+    ],
+    "puan": 14,
+    "konular": [],
+    "eklendi": "2027-01-01",
+    "sayi": null
   }
 }

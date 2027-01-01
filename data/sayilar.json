@@ -3877,5 +3877,201 @@
         "sayi": 21
       }
     ]
+  },
+  {
+    "no": 22,
+    "tarih": "2027-01-01",
+    "kayitlar": [
+      {
+        "pmid": "43257622",
+        "baslik": "Patient Experience and Outcomes With Silicone vs Nonsilicone Ureteral Stents After Ureteroscopy: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.50823",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Comparative Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Female",
+          "Ureteroscopy",
+          "Stents",
+          "Male",
+          "Middle Aged",
+          "Silicones",
+          "Patient Reported Outcome Measures",
+          "Patient Satisfaction",
+          "Postoperative Pain",
+          "Aged",
+          "Ureter",
+          "Pain Measurement",
+          "Adult",
+          "Treatment Outcome"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2027-01-01",
+        "sayi": 22
+      },
+      {
+        "pmid": "43245249",
+        "baslik": "Integrated Acupuncture for Moderate Depression: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.50331",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "mesh": [
+          "Humans",
+          "Female",
+          "Acupuncture Therapy",
+          "Adult",
+          "Middle Aged",
+          "Sertraline",
+          "Male",
+          "Treatment Outcome",
+          "Depression",
+          "China",
+          "Adolescent",
+          "Antidepressive Agents",
+          "Young Adult",
+          "Combined Modality Therapy",
+          "Aged"
+        ],
+        "yil": "2026",
+        "ay": "Dec",
+        "gun": "01",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "Multicenter Study +2",
+          "A dergisi +6"
+        ],
+        "puan": 16,
+        "konular": [],
+        "eklendi": "2027-01-01",
+        "sayi": 22
+      },
+      {
+        "pmid": "43056116",
+        "baslik": "Milk Fat Globule Membrane-Enriched Formula and Cognition Among Formula-Fed Infants: A Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.44537",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Infant Formula",
+          "Glycolipids",
+          "Infant",
+          "Cognition",
+          "Male",
+          "Lipid Droplets",
+          "Glycoproteins",
+          "Female",
+          "Child Development",
+          "Breast Feeding",
+          "New Zealand",
+          "Infant, Newborn"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "A dergisi +6"
+        ],
+        "puan": 14,
+        "konular": [],
+        "eklendi": "2026-11-20",
+        "sayi": 22
+      },
+      {
+        "pmid": "43077205",
+        "baslik": "Subsidies and Behavioral Interventions to Increase Online Fruit and Vegetable Purchasing: A Pilot Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.45233",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Fruit",
+          "Vegetables",
+          "Pilot Projects",
+          "Female",
+          "Male",
+          "Middle Aged",
+          "Adult",
+          "Aged",
+          "Consumer Behavior",
+          "Text Messaging",
+          "Internet",
+          "Health Promotion",
+          "Commerce",
+          "Choice Behavior"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "A dergisi +6"
+        ],
+        "puan": 14,
+        "konular": [],
+        "eklendi": "2026-11-28",
+        "sayi": 22
+      },
+      {
+        "pmid": "43071380",
+        "baslik": "Mindfulness-Oriented Recovery Enhancement and Emergency Department Visits in Opioid Use: Secondary Analysis of a Randomized Clinical Trial.",
+        "dergi": "JAMA Netw Open",
+        "doi": "10.1001/jamanetworkopen.2026.44883",
+        "tipler": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "mesh": [
+          "Humans",
+          "Emergency Room Visits",
+          "Emergency Service, Hospital",
+          "Mindfulness",
+          "Female",
+          "Male",
+          "Middle Aged",
+          "Single-Blind Method",
+          "Veterans",
+          "Opioid-Related Disorders",
+          "Analgesics, Opioid",
+          "Chronic Pain"
+        ],
+        "yil": "2026",
+        "ay": "Nov",
+        "gun": "02",
+        "gerekce": [
+          "Randomized Controlled Trial +8",
+          "A dergisi +6"
+        ],
+        "puan": 14,
+        "konular": [],
+        "eklendi": "2026-11-28",
+        "sayi": 22
+      }
+    ]
   }
 ]
